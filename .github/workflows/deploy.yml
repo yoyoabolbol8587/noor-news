@@ -52,10 +52,11 @@ jobs:
       - name: Build the static site
         run: node scripts/build.mjs
 
+      # Pages must be enabled once in Settings → Pages → Source: GitHub Actions.
+      # The action cannot enable it here because `enablement` requires a PAT,
+      # not the default GITHUB_TOKEN.
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
 
       - name: Upload static site artifact
         uses: actions/upload-pages-artifact@v3
