@@ -81,6 +81,7 @@ export function renderDocument(app, {
   const ogImage = image || app.urls.absolute("assets/og-image.png");
   const searchAr = app.urls.href("data/search-ar.json");
   const searchEn = app.urls.href("data/search-en.json");
+  const assetVersion = app.builtAt ? new Date(app.builtAt).getTime() : "";
   const consent = app.adsEnabled
     ? `<div class="consent" id="consent" hidden role="dialog" aria-modal="false" aria-labelledby="consent-title">
         <div class="consent-inner">
@@ -129,9 +130,9 @@ export function renderDocument(app, {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
   <script>(function(){try{var t=localStorage.getItem("noor-theme");if(t!=="dark"&&t!=="light"){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-  <link rel="stylesheet" href="${app.urls.href("assets/styles.css")}">
+  <link rel="stylesheet" href="${app.urls.href("assets/styles.css")}?v=${assetVersion}">
   ${structured.map(jsonLd).join("\n  ")}
-  <script defer src="${app.urls.href("assets/app.js")}" data-base="${esc(app.urls.href(""))}" data-ads="${app.adsEnabled ? "1" : "0"}" data-search-ar="${esc(searchAr)}" data-search-en="${esc(searchEn)}" data-lang="${lang}"></script>
+  <script defer src="${app.urls.href("assets/app.js")}?v=${assetVersion}" data-base="${esc(app.urls.href(""))}" data-ads="${app.adsEnabled ? "1" : "0"}" data-search-ar="${esc(searchAr)}" data-search-en="${esc(searchEn)}" data-lang="${lang}"></script>
 </head>
 <body class="${esc(bodyClass)}" data-lang="${lang}">
   <a class="skip-link" href="#main">${label(lang, "skip")}</a>
@@ -153,7 +154,7 @@ function renderHeader(app, lang, alternates = {}) {
   const social = app.site.social || {};
   return `<header class="site-header" id="site-header">
   <div class="header-main shell">
-    <a class="brand" href="${app.homeHref(lang)}" aria-label="${esc(siteName)}">
+    <a class="brand" href="${app.homeHref(lang)}">
       ${logoMark()}
       <span class="brand-text">
         <strong>${esc(siteName)}</strong>
@@ -238,18 +239,18 @@ function renderFooter(app, lang) {
       <p>${esc(app.t(app.site.description, lang))}</p>
     </div>
     <div class="footer-col">
-      <h3>${lang === "ar" ? "روابط" : "Links"}</h3>
+      <p class="footer-heading">${lang === "ar" ? "روابط" : "Links"}</p>
       <a href="${app.homeHref(lang)}">${label(lang, "home")}</a>
       <a href="${app.staticHref("search", lang)}">${label(lang, "search")}</a>
       ${pages.map(([name, text]) => `<a href="${app.staticHref(name, lang)}">${esc(text)}</a>`).join("\n      ")}
     </div>
     <div class="footer-col">
-      <h3>${lang === "ar" ? "الأقسام" : "Sections"}</h3>
+      <p class="footer-heading">${lang === "ar" ? "الأقسام" : "Sections"}</p>
       ${app.topCategories(lang, 6).map((category) => `<a href="${app.categoryHref(category.id, lang)}">${esc(app.t(category.names, lang))}</a>`).join("\n      ")}
       <a href="${app.urls.href(lang === "ar" ? "rss-ar.xml" : "rss-en.xml")}">${icon("rss")} RSS</a>
     </div>
     <div class="footer-col">
-      <h3>${lang === "ar" ? "تواصل" : "Get in touch"}</h3>
+      <p class="footer-heading">${lang === "ar" ? "تواصل" : "Get in touch"}</p>
       <a href="mailto:${esc(app.site.email)}">${icon("mail")} ${esc(app.site.email)}</a>
       ${Object.entries(app.site.social || {}).filter(([, url]) => url).map(([name, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${icon(name === "x" ? "x" : name)} ${esc(name)}</a>`).join("\n      ")}
       <p class="footer-note">${lang === "ar" ? "محتوى إخباري من مصادر رسمية، دون ادعاء ملكية." : "News from official sources, with no claim of ownership."}</p>
@@ -395,7 +396,7 @@ export function renderHome(app, lang) {
   </section>`;
 
   const latestSection = `<section class="latest-section shell" aria-labelledby="latest-title">
-    ${sectionHead(lang, { eyebrow: lang === "ar" ? "تحديث مستمر" : "Updated continuously", title: label(lang, "latest"), href: moreHref, more: label(lang, "more"), id: "latest-title" })}
+    ${sectionHead(lang, { eyebrow: lang === "ar" ? "تحديث مستمر" : "Updated continuously", title: label(lang, "latest"), href: moreHref, more: lang === "ar" ? "المزيد من الأخبار" : "More news", id: "latest-title" })}
     <div class="content-grid">
       <div class="cards news-grid">
         ${latest.map((article, index) => articleCard(app, article, { eager: index < 3 })).join("\n        ")}
@@ -408,7 +409,7 @@ export function renderHome(app, lang) {
     const items = all.filter((article) => article.category === category.id).slice(0, 4);
     if (!items.length) return "";
     return `<section class="category-block shell" data-reveal>
-      ${sectionHead(lang, { eyebrow: label(lang, "categories"), title: app.t(category.names, lang), href: app.categoryHref(category.id, lang), more: label(lang, "more") })}
+      ${sectionHead(lang, { eyebrow: label(lang, "categories"), title: app.t(category.names, lang), href: app.categoryHref(category.id, lang), more: lang === "ar" ? "المزيد في هذا القسم" : `More in ${app.t(category.names, lang)}` })}
       <div class="cards category-grid">${items.map((article) => articleCard(app, article)).join("")}</div>
     </section>`;
   }).join("\n  ");

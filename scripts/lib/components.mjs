@@ -50,9 +50,11 @@ export function mediaBlock(app, article, { eager = false, badge = "" } = {}) {
   const image = article.image
     ? `<img src="${esc(article.image)}" alt="${esc(article.title)}" loading="${eager ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer">`
     : "";
-  return `<a class="card-media cat-${esc(article.category)} ${image ? "has-image" : "no-image"}" href="${href}" aria-label="${esc(article.title)}">
+  const accessibleTitle = image ? "" : `<span class="sr-only">${esc(article.title)}</span>`;
+  return `<a class="card-media cat-${esc(article.category)} ${image ? "has-image" : "no-image"}" href="${href}">
     <span class="media-fallback" aria-hidden="true"><span class="fallback-glyph">✦</span><span class="fallback-label">${esc(category)}</span></span>
     ${image}
+    ${accessibleTitle}
     ${badge ? `<span class="cat-pill">${esc(badge)}</span>` : ""}
   </a>`;
 }
@@ -97,12 +99,13 @@ export function miniCard(app, article) {
 }
 
 export function sectionHead(lang, { eyebrow = "", title, href = "", more = "", id = "" }) {
+  const moreText = more || (lang === "ar" ? "المزيد" : "More");
   return `<div class="section-head">
     <div>
       ${eyebrow ? `<span class="eyebrow">${esc(eyebrow)}</span>` : ""}
       <h2${id ? ` id="${esc(id)}"` : ""}>${esc(title)}</h2>
     </div>
-    ${href ? `<a class="more-link" href="${href}">${esc(more || (lang === "ar" ? "المزيد" : "More"))} ${icon("arrow", "more-arrow")}</a>` : ""}
+    ${href ? `<a class="more-link" href="${href}" aria-label="${esc(moreText)}: ${esc(title)}">${esc(moreText)} ${icon("arrow", "more-arrow")}</a>` : ""}
   </div>`;
 }
 

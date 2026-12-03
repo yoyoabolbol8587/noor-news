@@ -466,7 +466,7 @@ html[lang="en"] .page-header h1 { font-family: var(--font-en); font-weight: 800;
 .sources-table tr:last-child td { border-bottom: 0; }
 .sources-table strong { display: block; font-size: 0.86rem; }
 .table-sub { display: block; margin-top: 4px; color: var(--muted); font-size: 0.72rem; line-height: 1.55; max-width: 42ch; }
-.table-link { display: inline-flex; align-items: center; gap: 4px; color: var(--emerald); font-weight: 600; margin-inline-end: 10px; white-space: nowrap; }
+.table-link { display: inline-flex; align-items: center; gap: 4px; min-height: 24px; padding-block: 2px; color: var(--emerald); font-weight: 600; margin-inline-end: 10px; white-space: nowrap; }
 .table-link .icon { width: 13px; height: 13px; }
 .health-pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border-radius: 999px; font-size: 0.68rem; font-weight: 700; white-space: nowrap; }
 .health-pill.ok { background: color-mix(in srgb, var(--ok) 14%, transparent); color: var(--ok); }
@@ -504,12 +504,12 @@ body.search-open { overflow: hidden; }
 .footer-brand .brand-text small { color: rgba(217, 232, 225, 0.6); }
 .footer-brand p { color: rgba(217, 232, 225, 0.66); font-size: 0.8rem; line-height: 1.75; max-width: 38ch; margin-top: 14px; }
 .footer-col { display: flex; flex-direction: column; align-items: flex-start; gap: 7px; }
-.footer-col h3 { color: var(--gold); font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 6px; }
+.footer-heading { color: var(--gold); font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 6px; }
 .footer-col a { color: rgba(217, 232, 225, 0.8); font-size: 0.8rem; display: inline-flex; align-items: center; gap: 6px; }
 .footer-col a:hover { color: var(--gold); }
 .footer-col .icon { width: 14px; height: 14px; }
-.footer-note { color: rgba(217, 232, 225, 0.48); font-size: 0.68rem; line-height: 1.6; margin-top: 8px; }
-.footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-block: 16px; border-top: 1px solid rgba(255, 255, 255, 0.11); color: rgba(217, 232, 225, 0.55); font-size: 0.7rem; }
+.footer-note { color: rgba(217, 232, 225, 0.66); font-size: 0.68rem; line-height: 1.6; margin-top: 8px; }
+.footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-block: 16px; border-top: 1px solid rgba(255, 255, 255, 0.11); color: rgba(217, 232, 225, 0.66); font-size: 0.7rem; }
 
 /* ---------- Consent / empty ---------- */
 .consent { position: fixed; inset-inline: 16px; bottom: 16px; z-index: 180; background: var(--paper-2); border: 1px solid var(--line-strong); border-radius: 18px; box-shadow: var(--shadow-lg); padding: 16px 18px; }
