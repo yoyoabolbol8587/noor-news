@@ -115,6 +115,7 @@ function buildCopy(app) {
         <p>نستبعد الأخبار بلا تاريخ صالح، أو التي تعود إلى المستقبل، أو الأقدم من 30 يومًا للأخبار و120 يومًا للمقالات. هذا يمنع إعادة نشر مواد قديمة على أنها جديدة.</p>
         <h2>5. فلترة المحتوى</h2>
         <p>توجد قائمة حظر لمصطلحات الإباحة والمراهنات والكحول والتبغ والمخدرات. الهدف هو الحفاظ على بيئة محتوى لائقة للمعلنين وللقراء، وليس تقييد النقاش الديني المشروع.</p>
+        <p>كما نستبعد العناوين والمقتطفات التي تشير صراحة إلى العري أو الإثارة أو الملابس الكاشفة. ولا نعرض صور الأخبار الواردة من المصادر الإخبارية العامة؛ الصور تظهر فقط من المصادر الدينية المتخصصة، وتُحجب تلقائيًا إذا تضمّن النص أو رابط الصورة مؤشرات حساسة.</p>
         <h2>6. منع التكرار</h2>
         <p>نستخدم الرابط الأساسي بعد إزالة معاملات التتبع، إضافة إلى بصمة نصية للعنوان، لمنع تكرار الخبر الواحد من المصدر نفسه أو من مصادر متعددة.</p>
         <h2>7. الإسناد الكامل</h2>
@@ -144,6 +145,7 @@ function buildCopy(app) {
         <p>We reject stories with no valid date, dates far in the future, or ages beyond 30 days for news and 120 days for articles. This prevents old material from being presented as new.</p>
         <h2>5. Content filtering</h2>
         <p>A blocklist covers adult content, gambling, alcohol, tobacco and drugs. The purpose is to keep the site suitable for readers and advertisers, not to restrict legitimate religious discussion.</p>
+        <p>We also exclude headlines and excerpts that explicitly refer to nudity, sexualised imagery or revealing dress. Images from general news feeds are not displayed; images are kept only from specialised religious sources, and are removed automatically when the text or image URL triggers a modesty filter.</p>
         <h2>6. De-duplication</h2>
         <p>We use the canonical URL after stripping tracking parameters, plus a normalised title fingerprint, to prevent the same story from appearing twice.</p>
         <h2>7. Full attribution</h2>

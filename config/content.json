@@ -14,6 +14,66 @@
       "brothel", "prostitution"
     ]
   },
+  "modesty": {
+    "enabled": true,
+    "excludeKeywords": {
+      "ar": [
+        "نساء كاشفات", "نساء كاشفه", "نسوة كاشفات", "نسوه كاشفات",
+        "فتيات كاشفات", "فتيات كاشفه", "امرأة كاشفة", "امراه كاشفه",
+        "فتاة كاشفة", "فتاه كاشفه", "عارية", "عاريه", "عاريات",
+        "نصف عارية", "نصف عاريه", "شبه عارية", "شبه عاريه",
+        "ملابس عارية", "ملابس عاريه", "ملابس مثيرة", "ملابس مثيره",
+        "ملابس شفافة", "ملابس شفافه", "بيكيني", "مايوه", "لانجيري",
+        "حمالة صدر", "حماله صدر", "صدر مكشوف", "جسد مكشوف", "مفاتن",
+        "إغراء جنسي", "اغراء جنسي", "راقصة", "راقصه", "راقصات",
+        "رقص شرقي", "رقص شرقى", "عارضة أزياء", "عارضه ازياء",
+        "عارضات أزياء", "عارضات ازياء", "ملكة جمال", "ملكه جمال",
+        "خلاعة", "خلاعه", "إباحية", "اباحيه"
+      ],
+      "en": [
+        "scantily clad", "scantily-clad", "revealing outfit", "revealing clothes",
+        "revealing dress", "half-naked", "half naked", "semi-nude", "semi nude",
+        "topless", "nude", "naked", "bikini", "swimsuit", "swimwear", "lingerie",
+        "underwear", "cleavage", "low-cut", "see-through", "sheer dress",
+        "sexy", "seductive", "provocative", "stripper", "striptease", "playboy",
+        "onlyfans", "adult film", "adult star", "porn", "pornographic", "erotic",
+        "explicit images", "risque", "risqué", "prostitute", "prostitution", "escort",
+        "fashion model", "swimsuit model", "beauty pageant", "beauty queen"
+      ]
+    },
+    "blockedCategoryKeywords": {
+      "ar": ["أزياء", "ازياء", "موضة", "موضه", "تجميل", "مشاهير", "ترفيه", "إباحية", "اباحيه"],
+      "en": ["fashion", "beauty", "celebrity", "celebrities", "entertainment", "lifestyle", "swimwear", "lingerie", "adult", "porn"]
+    },
+    "imageSensitiveKeywords": {
+      "ar": [
+        "امرأة", "امراه", "المرأة", "المراه", "نساء", "نسوة", "نسوه", "فتاة", "فتاه",
+        "فتيات", "بنت", "بنات", "سيدة", "سيده", "سيدات", "ممثلة", "ممثله", "ممثلات",
+        "مغنية", "مغنيه", "مغنيات", "عارضة", "عارضه", "عارضات", "ملكة جمال", "ملكه جمال",
+        "راقصة", "راقصه", "راقصات", "فنانة", "فنانه", "فنانات", "مذيعة", "مذيعه", "مذيعات",
+        "طبيبة", "طبيبه", "طبيبات", "معلمة", "معلمه", "معلمات", "طالبة", "طالبه", "طالبات",
+        "باحثة", "باحثه", "باحثات", "ناشطة", "ناشطه", "ناشطات", "وزيرة", "وزيره", "وزيرات",
+        "رئيسة", "رئيسه", "رئيسات", "سفيرة", "سفيره", "سفيرات", "قاضية", "قاضيه", "قاضيات",
+        "لاعبة", "لاعبه", "لاعبات", "رياضية", "رياضيه", "رياضيات", "أزياء", "ازياء",
+        "موضة", "موضه", "تجميل", "مشاهير", "مشهورات"
+      ],
+      "en": [
+        "woman", "women", "female", "girl", "girls", "actress", "actresses", "singer",
+        "singers", "model", "models", "beauty queen", "beauty pageant", "fashion",
+        "celebrity", "celebrities", "dancer", "dancers", "presenter", "anchorwoman",
+        "sportswoman", "sportswomen", "athlete", "athletes", "female politician",
+        "female minister", "female judge", "female doctor", "female teacher",
+        "female student", "female researcher", "female activist", "makeup", "cosmetics",
+        "swimwear", "bikini", "lingerie", "underwear", "cleavage", "low-cut",
+        "see-through", "sexy", "seductive", "provocative"
+      ]
+    },
+    "imageUrlKeywords": {
+      "ar": ["بيكيني", "مايوه", "لانجيري", "عارية", "عاريه"],
+      "en": ["bikini", "swimsuit", "swimwear", "lingerie", "underwear", "nude", "naked", "topless", "cleavage", "sexy", "seductive", "provocative", "stripper", "playboy", "onlyfans", "fashion", "model", "beauty", "pool", "beach"]
+    },
+    "note": "Fail-closed modesty filter: explicit or sexualised headlines are excluded, general-news images are not displayed, and remaining images are removed when the text or image URL looks sensitive."
+  },
   "relevance": {
     "ar": [
       "اسلام", "اسلامي", "اسلاميه", "اسلاميون", "اسلاميين",

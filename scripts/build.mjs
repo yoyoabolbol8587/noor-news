@@ -9,6 +9,7 @@ import {
   renderNotFound, renderSearchPage, renderSources, renderStaticPage
 } from "./lib/pages.mjs";
 import { STATIC_PAGES } from "./lib/static-content.mjs";
+import { hasBlockedModestyCategory, modestyBlocklist, safeArticleImage } from "./lib/modesty.mjs";
 import {
   canonicalizeUrl, cleanText, hashId, hasAnyForm, hostAllowed, hostOf,
   parseDate, readingMinutes, slugify, sortByDateDesc,
@@ -78,7 +79,7 @@ function createUrls(site) {
 
 function contentBlocklist(content) {
   const blocked = content.blockedKeywords || {};
-  return [...(blocked.ar || []), ...(blocked.en || [])];
+  return [...(blocked.ar || []), ...(blocked.en || []), ...modestyBlocklist(content)];
 }
 
 function allRelevanceForms(content, lang) {
@@ -121,7 +122,9 @@ function validatePrevious(article, sourcesById, content, limits) {
   if (ageDays > maxAge || ageDays < -0.5) return null;
   const haystack = [article.title, article.summary, ...(article.categories || [])].join(" ");
   if (hasAnyForm(haystack, BLOCKED)) return null;
-  return article;
+  if (hasBlockedModestyCategory(article.categories, content)) return null;
+  const image = safeArticleImage({ image: article.image, source, text: haystack, content });
+  return image === article.image ? article : { ...article, image };
 }
 
 function processItem(raw, source, content, limits) {
@@ -143,6 +146,7 @@ function processItem(raw, source, content, limits) {
   const categories = (raw.categories || []).map((value) => cleanText(value)).filter(Boolean).slice(0, 8);
   const haystack = [title, raw.description, ...categories].join(" ");
   if (hasAnyForm(haystack, BLOCKED)) return null;
+  if (hasBlockedModestyCategory(categories, content)) return null;
 
   if (source.relevance === "general") {
     const forms = allRelevanceForms(content, source.lang);
@@ -150,7 +154,7 @@ function processItem(raw, source, content, limits) {
   }
 
   const summary = truncate(cleanText(raw.description || ""), limits.maxSummaryChars);
-  const image = /^https:\/\//i.test(raw.image || "") ? raw.image : "";
+  const image = safeArticleImage({ image: raw.image, source, text: haystack, content });
   const category = categoryFor(haystack, content);
   const canonical = canonicalizeUrl(url);
   const id = hashId(`${source.id}:${canonical}`);
@@ -178,7 +182,9 @@ function processItem(raw, source, content, limits) {
 
 function mergeArticles({ previous, fetched, sources, content, limits }) {
   const sourcesById = new Map(sources.map((source) => [source.id, source]));
-  const previousValid = previous.filter((article) => validatePrevious(article, sourcesById, content, limits));
+  const previousValid = previous
+    .map((article) => validatePrevious(article, sourcesById, content, limits))
+    .filter(Boolean);
   const previousIds = new Set(previousValid.map((article) => article.id));
   const hasCache = previousValid.length > 0;
 
