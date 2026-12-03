@@ -351,7 +351,21 @@ export function renderHome(app, lang) {
 
   const featured = pickFeatured(app, lang, 3);
   const featuredIds = new Set(featured.map((article) => article.id));
-  const latest = all.filter((article) => !featuredIds.has(article.id)).slice(0, app.site.limits.homePageSize);
+  const latestPool = all.filter((article) => !featuredIds.has(article.id));
+  const archivePages = Math.min(
+    app.site.limits.maxPages,
+    Math.ceil(all.length / app.site.limits.archivePageSize)
+  );
+  const hasMorePages = archivePages > 1;
+  // The home page is the first archive page. Keep the number of visible
+  // stories aligned with archivePageSize so page 2 starts exactly where the
+  // home page ends. If a language has too few stories for page 2, show every
+  // remaining story instead of linking to a page that does not exist.
+  const latestCount = hasMorePages
+    ? Math.max(app.site.limits.homePageSize, app.site.limits.archivePageSize - featured.length)
+    : latestPool.length;
+  const latest = latestPool.slice(0, latestCount);
+  const moreHref = hasMorePages ? app.pageHref(lang, 2) : "";
   const topCats = app.topCategories(lang, 3);
   const first = featured[0];
   const rest = featured.slice(1, 3);
@@ -381,7 +395,7 @@ export function renderHome(app, lang) {
   </section>`;
 
   const latestSection = `<section class="latest-section shell" aria-labelledby="latest-title">
-    ${sectionHead(lang, { eyebrow: lang === "ar" ? "تحديث مستمر" : "Updated continuously", title: label(lang, "latest"), href: lang === "ar" ? app.urls.href("page/2/") : app.urls.href("en/page/2/"), more: label(lang, "more"), id: "latest-title" })}
+    ${sectionHead(lang, { eyebrow: lang === "ar" ? "تحديث مستمر" : "Updated continuously", title: label(lang, "latest"), href: moreHref, more: label(lang, "more"), id: "latest-title" })}
     <div class="content-grid">
       <div class="cards news-grid">
         ${latest.map((article, index) => articleCard(app, article, { eager: index < 3 })).join("\n        ")}

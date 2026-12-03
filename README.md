@@ -3,6 +3,10 @@
 موقع أخباري مستقل ثنائي اللغة (العربية + الإنجليزية) متخصص في أخبار الأديان والعالم. The site **does not write news**: it aggregates headlines and short excerpts from a closed, manually-verified allowlist of official RSS feeds, names the source on every card, and sends the reader to the original article.
 
 > **Project location:** `G:\NoorNews` — deliberately outside `G:\Playnite`.
+>
+> **Live site:** <https://yoyoabolbol8587.github.io/noor-news/>
+> **Repository:** <https://github.com/yoyoabolbol8587/noor-news>
+> **Contact:** contact.noornews@gmail.com
 
 ---
 
@@ -245,7 +249,7 @@ NoorNews/
 
 ## 11. الحالة الحالية
 
-- 18 مصدرًا موثقًا، كلها استجابت بنجاح في آخر بناء.
+- 18 مصدرًا موثقًا. البناء المحلي تحقق من 18/18، وقد ترفض بعض المصادر طلبات مراكز البيانات مؤقتًا (تظهر حالتها في صفحة المصادر).
 - البناء يولّد صفحات عربية وإنجليزية + أرشيف وتصنيفات ومقالات وصفحات ثابتة.
 - واجهة RTL/LTR، وضع ليلي، بحث فوري، بطاقات متجاوبة، صفحة مصادر، وسياسة خصوصية وإعلان كاملة.
 - الإعلانات معطلة حتى تُضيف رقم AdSense وتوافق عليه.
