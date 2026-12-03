@@ -16,6 +16,7 @@
   },
   "modesty": {
     "enabled": true,
+    "blockFeedImages": true,
     "excludeKeywords": {
       "ar": [
         "نساء كاشفات", "نساء كاشفه", "نسوة كاشفات", "نسوه كاشفات",
@@ -72,7 +73,7 @@
       "ar": ["بيكيني", "مايوه", "لانجيري", "عارية", "عاريه"],
       "en": ["bikini", "swimsuit", "swimwear", "lingerie", "underwear", "nude", "naked", "topless", "cleavage", "sexy", "seductive", "provocative", "stripper", "playboy", "onlyfans", "fashion", "model", "beauty", "pool", "beach"]
     },
-    "note": "Fail-closed modesty filter: explicit or sexualised headlines are excluded, general-news images are not displayed, and remaining images are removed when the text or image URL looks sensitive."
+    "note": "Fail-closed modesty filter: explicit or sexualised headlines are excluded, and feed images are blocked entirely because a photograph cannot be verified by text. Images can only be enabled for a manually reviewed source by setting blockFeedImages to false and per-source rules."
   },
   "relevance": {
     "ar": [

@@ -37,12 +37,14 @@ export function isModestySensitive(text, content) {
 }
 
 /**
- * Fail closed for images. General-news sources are configured with
- * `"images": false`, and even approved image sources lose the image when the
- * text or the image URL looks like a fashion/celebrity/modesty risk.
+ * Fail closed for images. Feed images are blocked by default
+ * (`modesty.blockFeedImages`), because an automated text check cannot inspect
+ * a photograph. A specific source can still opt in only when feed images are
+ * explicitly allowed here after manual review.
  */
 export function safeArticleImage({ image = "", source = {}, text = "", content }) {
   if (!image || !/^https:\/\//i.test(image)) return "";
+  if (content?.modesty?.blockFeedImages !== false) return "";
   if (source.images === false) return "";
   if (!modestyEnabled(content)) return image;
   const policy = content.modesty || {};
