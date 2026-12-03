@@ -1,0 +1,298 @@
+{
+  "version": 2,
+  "note": "Only official RSS/Atom feeds from established outlets and institutions. Every feed URL and every item link is checked against the allow-lists below before publishing. Do not add a source unless you have verified its official feed yourself.",
+  "sources": [
+    {
+      "id": "bbc-arabic",
+      "lang": "ar",
+      "type": "news",
+      "relevance": "general",
+      "name": { "ar": "بي بي سي عربي", "en": "BBC Arabic" },
+      "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
+      "homepage": "https://www.bbc.com/arabic",
+      "feedHosts": ["bbci.co.uk"],
+      "linkHosts": ["bbc.com", "bbc.co.uk"],
+      "country": "GB",
+      "trust": {
+        "ar": "هيئة الإذاعة البريطانية خدمة عامة تأسست عام 1922، ومن أعرق المؤسسات الإخبارية في العالم. انطلق قسمها العربي عام 1938.",
+        "en": "The BBC is the UK's public broadcaster, founded in 1922 and one of the world's most established news organisations. BBC Arabic launched in 1938."
+      }
+    },
+    {
+      "id": "dw-arabic",
+      "lang": "ar",
+      "type": "news",
+      "relevance": "general",
+      "name": { "ar": "دويتشه فيله عربي", "en": "DW Arabic" },
+      "feed": "https://rss.dw.com/rdf/rss-ar-all",
+      "homepage": "https://www.dw.com/ar",
+      "feedHosts": ["dw.com"],
+      "linkHosts": ["dw.com"],
+      "country": "DE",
+      "trust": {
+        "ar": "هيئة البث الدولية الألمانية العامة (دويتشه فيله)، تأسست عام 1953 وتمولها الحكومة الألمانية.",
+        "en": "Deutsche Welle is Germany's international public broadcaster, founded in 1953 and funded by the German federal government."
+      }
+    },
+    {
+      "id": "france24-arabic",
+      "lang": "ar",
+      "type": "news",
+      "relevance": "general",
+      "name": { "ar": "فرانس 24 عربي", "en": "France 24 Arabic" },
+      "feed": "https://www.france24.com/ar/rss",
+      "homepage": "https://www.france24.com/ar/",
+      "feedHosts": ["france24.com"],
+      "linkHosts": ["france24.com"],
+      "country": "FR",
+      "trust": {
+        "ar": "قناة إخبارية دولية عامة ممولة من الحكومة الفرنسية، تبث بالعربية منذ عام 2006.",
+        "en": "An international public news channel funded by the French government, broadcasting in Arabic since 2006."
+      }
+    },
+    {
+      "id": "sky-news-arabia",
+      "lang": "ar",
+      "type": "news",
+      "relevance": "general",
+      "name": { "ar": "سكاي نيوز عربية", "en": "Sky News Arabia" },
+      "feed": "https://www.skynewsarabia.com/rss",
+      "homepage": "https://www.skynewsarabia.com",
+      "feedHosts": ["skynewsarabia.com"],
+      "linkHosts": ["skynewsarabia.com"],
+      "country": "AE",
+      "trust": {
+        "ar": "قناة إخبارية عربية مقرها أبوظبي، انطلقت عام 2012 بشراكة بين Sky البريطانية ومجموعة أبوظبي للإعلام.",
+        "en": "An Arabic news channel based in Abu Dhabi, launched in 2012 as a partnership between Sky News and Abu Dhabi Media Investment Corporation."
+      }
+    },
+    {
+      "id": "cnn-arabic",
+      "lang": "ar",
+      "type": "news",
+      "relevance": "general",
+      "name": { "ar": "سي إن إن عربية", "en": "CNN Arabic" },
+      "feed": "https://arabic.cnn.com/rss",
+      "homepage": "https://arabic.cnn.com",
+      "feedHosts": ["cnn.com"],
+      "linkHosts": ["cnn.com"],
+      "country": "US",
+      "trust": {
+        "ar": "النسخة العربية من شبكة CNN الأمريكية الإخبارية، انطلقت عام 2002 ومقرها دبي.",
+        "en": "The Arabic-language edition of CNN, launched in 2002 and based in Dubai."
+      }
+    },
+    {
+      "id": "alhurra",
+      "lang": "ar",
+      "type": "news",
+      "relevance": "general",
+      "name": { "ar": "الحرة", "en": "Al Hurra" },
+      "feed": "https://www.alhurra.com/rss",
+      "homepage": "https://www.alhurra.com",
+      "feedHosts": ["alhurra.com"],
+      "linkHosts": ["alhurra.com"],
+      "country": "US",
+      "trust": {
+        "ar": "قناة إخبارية أمريكية ناطقة بالعربية، ممولة من الحكومة الأمريكية، انطلقت عام 2004.",
+        "en": "An Arabic-language news channel funded by the US government, launched in 2004."
+      }
+    },
+    {
+      "id": "asharq-alawsat",
+      "lang": "ar",
+      "type": "news",
+      "relevance": "general",
+      "name": { "ar": "الشرق الأوسط", "en": "Asharq Al-Awsat" },
+      "feed": "https://aawsat.com/feed",
+      "homepage": "https://aawsat.com",
+      "feedHosts": ["aawsat.com"],
+      "linkHosts": ["aawsat.com"],
+      "country": "GB",
+      "trust": {
+        "ar": "صحيفة عربية دولية مقرها لندن، تصدر منذ عام 1978 وتغطي الشرق الأوسط والعالم.",
+        "en": "An international Arabic newspaper based in London, published since 1978, covering the Middle East and the world."
+      }
+    },
+    {
+      "id": "alghad",
+      "lang": "ar",
+      "type": "news",
+      "relevance": "general",
+      "name": { "ar": "الغد", "en": "Al Ghad" },
+      "feed": "https://alghad.com/rss",
+      "homepage": "https://alghad.com",
+      "feedHosts": ["alghad.com"],
+      "linkHosts": ["alghad.com"],
+      "country": "JO",
+      "trust": {
+        "ar": "صحيفة أردنية يومية مستقلة تصدر منذ عام 2004.",
+        "en": "An independent Jordanian daily newspaper published since 2004."
+      }
+    },
+    {
+      "id": "alukah-sharia",
+      "lang": "ar",
+      "type": "article",
+      "relevance": "religion",
+      "name": { "ar": "الألوكة — آفاق الشريعة", "en": "Alukah — Sharia" },
+      "feed": "https://www.alukah.net/RSS/Rss-Feeds.aspx?t=Sharia",
+      "homepage": "https://www.alukah.net",
+      "feedHosts": ["alukah.net"],
+      "linkHosts": ["alukah.net"],
+      "expectTitle": "آفاق الشريعة",
+      "preferHttps": true,
+      "country": "SA",
+      "trust": {
+        "ar": "شبكة الألوكة منصة علمية شرعية تنشر المقالات والخطب والبحوث الشرعية.",
+        "en": "Alukah is an Arabic scholarly platform publishing Sharia articles, sermons and research."
+      }
+    },
+    {
+      "id": "alukah-world-muslims",
+      "lang": "ar",
+      "type": "article",
+      "relevance": "religion",
+      "name": { "ar": "الألوكة — المسلمون في العالم", "en": "Alukah — World Muslims" },
+      "feed": "https://www.alukah.net/RSS/Rss-Feeds.aspx?t=World_Muslims",
+      "homepage": "https://www.alukah.net",
+      "feedHosts": ["alukah.net"],
+      "linkHosts": ["alukah.net"],
+      "expectTitle": "المسلمون في العالم",
+      "preferHttps": true,
+      "country": "SA",
+      "trust": {
+        "ar": "قسم في شبكة الألوكة يتابع أخبار المسلمين والجاليات الإسلامية حول العالم.",
+        "en": "An Alukah section covering news of Muslims and Islamic communities around the world."
+      }
+    },
+    {
+      "id": "religion-news-service",
+      "lang": "en",
+      "type": "news",
+      "relevance": "religion",
+      "name": { "ar": "خدمة أخبار الأديان", "en": "Religion News Service" },
+      "feed": "https://religionnews.com/feed/",
+      "homepage": "https://religionnews.com",
+      "feedHosts": ["religionnews.com"],
+      "linkHosts": ["religionnews.com"],
+      "country": "US",
+      "trust": {
+        "ar": "وكالة أنباء دينية أمريكية مستقلة تأسست عام 1934، تغطي الأديان في العالم.",
+        "en": "An independent American religion news agency founded in 1934, covering faith around the world."
+      }
+    },
+    {
+      "id": "vatican-news",
+      "lang": "en",
+      "type": "news",
+      "relevance": "religion",
+      "name": { "ar": "أخبار الفاتيكان", "en": "Vatican News" },
+      "feed": "https://www.vaticannews.va/en.rss.xml",
+      "homepage": "https://www.vaticannews.va/en.html",
+      "feedHosts": ["vaticannews.va"],
+      "linkHosts": ["vaticannews.va", "vatican.va"],
+      "country": "VA",
+      "trust": {
+        "ar": "الموقع الإخباري الرسمي للفاتيكان والكرسي الرسولي.",
+        "en": "The official news portal of the Vatican and the Holy See."
+      }
+    },
+    {
+      "id": "christianity-today",
+      "lang": "en",
+      "type": "news",
+      "relevance": "religion",
+      "name": { "ar": "كريستيانيتي توداي", "en": "Christianity Today" },
+      "feed": "https://www.christianitytoday.com/feed/",
+      "homepage": "https://www.christianitytoday.com",
+      "feedHosts": ["christianitytoday.com"],
+      "linkHosts": ["christianitytoday.com"],
+      "country": "US",
+      "trust": {
+        "ar": "مجلة مسيحية إنجيلية أمريكية تأسست عام 1956، تنشر أخبارًا وتحليلات وبحوثًا.",
+        "en": "An American evangelical Christian magazine founded in 1956, publishing news, analysis and research."
+      }
+    },
+    {
+      "id": "the-new-arab",
+      "lang": "en",
+      "type": "news",
+      "relevance": "general",
+      "name": { "ar": "ذا نيو عرب", "en": "The New Arab" },
+      "feed": "https://www.newarab.com/rss",
+      "homepage": "https://www.newarab.com",
+      "feedHosts": ["newarab.com"],
+      "linkHosts": ["newarab.com", "alaraby.co.uk"],
+      "country": "GB",
+      "trust": {
+        "ar": "موقع إخباري عربي ناطق بالإنجليزية مقره لندن، يغطي الشرق الأوسط وشؤون المسلمين.",
+        "en": "A London-based English-language news outlet covering the Middle East and Muslim affairs."
+      }
+    },
+    {
+      "id": "dw-english",
+      "lang": "en",
+      "type": "news",
+      "relevance": "general",
+      "name": { "ar": "دويتشه فيله إنجليزي", "en": "DW English" },
+      "feed": "https://rss.dw.com/rdf/rss-en-all",
+      "homepage": "https://www.dw.com/en",
+      "feedHosts": ["dw.com"],
+      "linkHosts": ["dw.com"],
+      "country": "DE",
+      "trust": {
+        "ar": "هيئة البث الدولية الألمانية العامة (دويتشه فيله)، تأسست عام 1953.",
+        "en": "Germany's international public broadcaster, founded in 1953."
+      }
+    },
+    {
+      "id": "bbc-world",
+      "lang": "en",
+      "type": "news",
+      "relevance": "general",
+      "name": { "ar": "بي بي سي — العالم", "en": "BBC World" },
+      "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "homepage": "https://www.bbc.com/news/world",
+      "feedHosts": ["bbci.co.uk"],
+      "linkHosts": ["bbc.com", "bbc.co.uk"],
+      "country": "GB",
+      "trust": {
+        "ar": "قسم الأخبار العالمية في هيئة الإذاعة البريطانية.",
+        "en": "The world news desk of the BBC."
+      }
+    },
+    {
+      "id": "pew-research",
+      "lang": "en",
+      "type": "article",
+      "relevance": "general",
+      "name": { "ar": "مركز بيو للأبحاث", "en": "Pew Research Center" },
+      "feed": "https://www.pewresearch.org/feed/",
+      "homepage": "https://www.pewresearch.org",
+      "feedHosts": ["pewresearch.org"],
+      "linkHosts": ["pewresearch.org"],
+      "country": "US",
+      "trust": {
+        "ar": "مركز أبحاث أمريكي غير حزبي يجري استطلاعات ودراسات حول الدين والمجتمع.",
+        "en": "A nonpartisan American research center conducting surveys and studies on religion and society."
+      }
+    },
+    {
+      "id": "muslim-matters",
+      "lang": "en",
+      "type": "article",
+      "relevance": "religion",
+      "name": { "ar": "مسلم ماترز", "en": "MuslimMatters" },
+      "feed": "https://www.muslimmatters.org/feed/",
+      "homepage": "https://www.muslimmatters.org",
+      "feedHosts": ["muslimmatters.org"],
+      "linkHosts": ["muslimmatters.org"],
+      "country": "US",
+      "trust": {
+        "ar": "مجلة إسلامية إلكترونية مستقلة تنشر مقالات وتحليلات.",
+        "en": "An independent Islamic online magazine publishing articles and analysis."
+      }
+    }
+  ]
+}

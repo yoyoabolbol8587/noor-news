@@ -1,0 +1,15 @@
+{
+  "name": "noor-news",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Noor News — automated, source-attributed religion & world news site (Arabic + English).",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/build.mjs --verify-only",
+    "preview": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": {
+    "ar": "نور نيوز",
+    "en": "Noor News"
+  },
+  "shortName": {
+    "ar": "نور",
+    "en": "Noor"
+  },
+  "tagline": {
+    "ar": "أخبار الأديان والعالم من مصادر رسمية",
+    "en": "Religion and world news from official sources"
+  },
+  "description": {
+    "ar": "نور نيوز موقع أخباري مستقل يجمع الأخبار الدينية والعالمية من مصادر رسمية موثوقة، مع ذكر المصدر والرابط الأصلي في كل خبر.",
+    "en": "Noor News is an independent news site that aggregates religion and world news from official, trusted sources, with attribution and a link to the original story."
+  },
+  "origin": "https://yoyoabolbol8587.github.io",
+  "basePath": "/",
+  "customDomain": "",
+  "email": "contact.noornews@gmail.com",
+  "googleSiteVerification": "",
+  "social": {
+    "x": "",
+    "facebook": "",
+    "telegram": "",
+    "youtube": ""
+  },
+  "newsletterUrl": "",
+  "limits": {
+    "maxArticles": 420,
+    "maxAgeDays": {
+      "news": 30,
+      "article": 120
+    },
+    "maxItemsPerSource": 42,
+    "dailyCapPerSource": 4,
+    "homePageSize": 12,
+    "archivePageSize": 18,
+    "maxPages": 30,
+    "fetchTimeoutMs": 25000,
+    "fetchConcurrency": 4,
+    "maxSummaryChars": 320
+  }
+}

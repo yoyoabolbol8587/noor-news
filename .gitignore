@@ -1,0 +1,20 @@
+# Generated site output
+dist/
+
+# Generated data snapshots and search indexes (rebuilt on every run;
+# GitHub Actions keeps a rolling cache for de-duplication)
+data/
+
+# Local environment and logs
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Dependencies (the project intentionally has none)
+node_modules/

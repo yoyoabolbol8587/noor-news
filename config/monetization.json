@@ -1,0 +1,29 @@
+{
+  "adsense": {
+    "enabled": false,
+    "client": "",
+    "slots": {
+      "home": "",
+      "article": "",
+      "sidebar": ""
+    }
+  },
+  "affiliate": [],
+  "sponsor": {
+    "enabled": false,
+    "label": { "ar": "مساحة رعاية", "en": "Sponsorship" },
+    "title": {
+      "ar": "ادعم نور نيوز",
+      "en": "Support Noor News"
+    },
+    "text": {
+      "ar": "مساحة مخصصة للرعاة والجهات التي تشاركنا قيم المصادر الموثوقة.",
+      "en": "A space for sponsors who share our commitment to trusted sources."
+    },
+    "url": ""
+  },
+  "policy": {
+    "blockedCategories": ["adult", "gambling", "alcohol", "tobacco", "weapons", "violence"],
+    "note": "Do not enable any ad network that serves adult, gambling, alcohol, tobacco or weapons advertising. In AdSense, block these categories in Brand safety > Blocking controls. AdSense approval is never guaranteed and requires original value; see README."
+  }
+}

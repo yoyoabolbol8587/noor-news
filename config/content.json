@@ -1,0 +1,163 @@
+{
+  "blockedKeywords": {
+    "ar": [
+      "اباحي", "اباحيه", "اباحيات", "جنس", "جنسي", "جنسيه", "عاري", "عاريه", "تعري", "شهواني", "شهوانيه",
+      "مراهنات", "مراهنه", "مراهن", "قمار", "كازينو", "يانصيب", "رهان", "رهانات",
+      "خمور", "خمر", "كحول", "بيرة", "نبيذ", "مخدرات", "ماريجوانا", "كوكايين", "هيروين",
+      "تدخين", "سجائر", "فيب", "عاهرات", "دعاره"
+    ],
+    "en": [
+      "porn", "pornography", "pornographic", "nude", "nudity", "naked", "sex", "sexual",
+      "escort", "escorts", "casino", "casinos", "betting", "gambling", "lottery",
+      "alcohol", "beer", "wine", "liquor", "vodka", "whisky", "whiskey",
+      "drugs", "marijuana", "cocaine", "heroin", "vaping", "cigarettes", "tobacco",
+      "brothel", "prostitution"
+    ]
+  },
+  "relevance": {
+    "ar": [
+      "اسلام", "اسلامي", "اسلاميه", "اسلاميون", "اسلاميين",
+      "مسلم", "مسلمه", "مسلمون", "مسلمين", "مسلمات",
+      "قران", "قراني", "قرانيه", "تفسير", "تفسيري", "مفسر", "مفسرين",
+      "احاديث", "نبوي", "نبوية", "نبويه", "حديث نبوي", "سنه نبويه",
+      "فقه", "فقهي", "فقهيه", "فقهاء", "فقها",
+      "فتوى", "فتاوي", "فتاويه", "مفتي", "افتاء",
+      "شريعه", "شريعي", "شريعيه", "حلال", "حرام",
+      "مسجد", "مساجد", "مصلى", "مصليات",
+      "صلاه", "صلوات", "يصلي", "يصلون", "مصلين", "مصلون",
+      "صيام", "صوم", "صائم", "صائمين", "صائمون",
+      "رمضان", "رمضاني", "رمضانيه",
+      "حج", "حجاج", "حجيج", "الحجيج", "معتمر", "معتمرين", "معتمره", "العمره",
+      "اضحيه", "اضاحي", "اضحي",
+      "زكاه", "زكوات", "صدقه", "صدقات",
+      "دعاء", "ادعيه", "خطبه", "خطب",
+      "مشايخ", "ازهري", "ازهر", "دار الافتاء",
+      "كنيسه", "كنائس", "كنيس", "كاتدرائيه",
+      "بابا", "فاتيكان", "فاتيكاني", "بطريرك", "بطريركيه",
+      "اسقف", "اساقفه", "اسقفيه", "قسيس", "قساوسه", "راهب", "رهبان",
+      "مسيحي", "مسيحيه", "مسيحيون", "مسيحيين",
+      "يهود", "يهودي", "يهوديه", "يهوديون",
+      "معبد", "معابد", "حاخام", "حاخامات",
+      "ديانه", "اديان", "ديني", "دينيه", "دينيون", "دينيين",
+      "طائفه", "طوائف", "طائفي", "طائفيه",
+      "مذهب", "مذاهب", "مذهبي",
+      "شيعي", "شيعيه", "شيعه", "شيعيون", "شيعيين",
+      "صوفي", "صوفيه", "صوفيون",
+      "حجاب", "حجابات", "محجبه", "محجبات",
+      "مقدس", "مقدسه", "مقدسات", "كعبه", "اقصي",
+      "ازدراء", "تجديف", "جيلات", "جالية مسلمه", "مسلمو",
+      "مؤذن", "اذان", "تلاوه", "تلاوات", "تحفيظ", "اعتكاف", "معتكف",
+      "ليله القدر", "عيد الفطر", "عيد الاضحي", "عيد الاضحى",
+      "مولد نبوي", "المولد النبوي", "هجره نبويه", "اسراء", "معراج",
+      "حرية الدين", "حرية المعتقد", "اضطهاد ديني"
+    ],
+    "en": [
+      "religion", "religions", "religious", "religiously", "religiosity",
+      "faith", "faiths", "faithful", "islam", "islamic", "muslim", "muslims", "moslem",
+      "quran", "quranic", "koran", "hadith", "sunnah", "sunna", "fiqh", "fatwa", "fatwas",
+      "sharia", "shariah", "halal", "haram", "mosque", "mosques", "masjid",
+      "prayer", "prayers", "pray", "praying", "ramadan", "ramadhan", "hajj", "haj", "umrah",
+      "eid", "zakat", "imam", "imams", "sheikh", "sheikhs", "shaykh",
+      "church", "churches", "pope", "papal", "vatican", "patriarch", "bishop", "bishops",
+      "priest", "priests", "christian", "christians", "christianity", "jewish", "jew", "jews",
+      "judaism", "rabbi", "rabbis", "synagogue", "synagogues", "buddhist", "buddhism",
+      "hindu", "hindus", "hinduism", "sikh", "sikhs", "sikhism", "interfaith",
+      "clergy", "cleric", "clerics", "blasphemy", "blasphemous", "sacred",
+      "pilgrimage", "pilgrim", "pilgrims", "worship", "worshipper", "worshippers", "worshipping",
+      "diocese", "archbishop", "cardinal", "evangelical", "evangelicals", "gospel",
+      "bible", "biblical", "torah", "holy", "shrine", "shrines", "persecution",
+      "deity", "divine", "spirituality", "spiritual", "monastery", "monks", "nun", "nuns",
+      "scripture", "scriptures", "sermon", "sermons", "baptism", "eucharist", "communion",
+      "saint", "saints", "prophet", "prophets", "prophetic", "muhammad", "jesus",
+      "sunni", "shia", "shiite", "sufi", "sufism", "ahmadi", "alawite", "druze",
+      "orthodox", "catholic", "protestant", "pentecostal", "mormon", "jehovah",
+      "buddha", "krishna", "vishnu", "shiva", "ganesh", "guru",
+      "minaret", "mihrab", "hijab", "niqab", "burqa", "madrasa", "madrasah",
+      "ulama", "ayatollah", "caliph", "ashura", "iftar", "suhoor", "kaaba",
+      "sabbath", "kosher", "passover", "hanukkah", "yom kippur", "rosh hashanah",
+      "diwali", "holi", "eid al-fitr", "eid al-adha", "lent", "easter", "christmas",
+      "good friday", "pentecost", "advent", "epiphany", "conclave", "encyclical",
+      "homily", "rosary", "canonization", "beatification", "religious freedom",
+      "religious persecution", "islamophobia", "jihad", "jihadi", "shrine"
+    ]
+  },
+  "categories": [
+    {
+      "id": "quran",
+      "names": { "ar": "القرآن والتفسير", "en": "Quran & Tafsir" },
+      "keywords": {
+        "ar": ["قران", "قراني", "قرانيه", "تفسير", "تفسيري", "مفسر", "مفسرين", "تلاوه", "تلاوات", "تحفيظ", "سوره", "سور", "ايه", "ايات", "جزء", "تجويد", "ختمه"],
+        "en": ["quran", "quranic", "koran", "surah", "surahs", "tafsir", "recitation", "tajweed", "verse", "verses", "memorization", "hifz"]
+      }
+    },
+    {
+      "id": "hadith",
+      "names": { "ar": "الحديث والسيرة", "en": "Hadith & Seerah" },
+      "keywords": {
+        "ar": ["احاديث", "نبوي", "نبوية", "نبويه", "حديث نبوي", "سنه نبويه", "سيره نبويه", "بخاري", "صحيح البخاري", "صحيح مسلم", "سنن", "ترمذي", "ابو داود", "نسائي", "ابن ماجه", "اسناد", "متن"],
+        "en": ["hadith", "sunnah", "sunna", "prophetic", "seerah", "sira", "bukhari", "tirmidhi", "narration", "narrator", "isnad"]
+      }
+    },
+    {
+      "id": "fiqh",
+      "names": { "ar": "الفقه والفتوى", "en": "Fiqh & Fatwa" },
+      "keywords": {
+        "ar": ["فقه", "فقهي", "فقهيه", "فقهاء", "فقها", "فتوى", "فتاوي", "فتاويه", "مفتي", "افتاء", "شريعه", "شريعي", "شريعيه", "حلال", "حرام", "حكم شرعي", "اجتهاد", "ميراث", "وصيه", "معاملات", "ربا", "نكاح", "طلاق", "عده", "حضانه", "نفقه"],
+        "en": ["fiqh", "fatwa", "fatwas", "mufti", "sharia", "shariah", "halal", "haram", "jurisprudence", "islamic law", "inheritance", "riba", "mahr", "nikah", "talaq"]
+      }
+    },
+    {
+      "id": "hajj",
+      "names": { "ar": "الحج والعمرة", "en": "Hajj & Umrah" },
+      "keywords": {
+        "ar": ["حج", "حجاج", "حجيج", "الحجيج", "معتمر", "معتمرين", "معتمره", "العمره", "عرفه", "عرفات", "مزدلفه", "احرام", "محرم", "طواف", "سعي", "كعبه", "الحرم", "المسجد الحرام", "جمرات", "هدي"],
+        "en": ["hajj", "haj", "umrah", "pilgrimage", "pilgrim", "pilgrims", "ihram", "tawaf", "arafat", "mina", "muzdalifah", "kaaba", "grand mosque"]
+      }
+    },
+    {
+      "id": "ramadan",
+      "names": { "ar": "رمضان والأعياد", "en": "Ramadan & Eid" },
+      "keywords": {
+        "ar": ["رمضان", "رمضاني", "رمضانيه", "صيام", "صوم", "صائم", "صائمين", "صائمون", "افطار", "سحور", "تراويح", "اعتكاف", "ليله القدر", "عيد الفطر", "عيد الاضحي", "عيد الاضحى", "اضحيه", "اضاحي", "تكبيرات", "زكاه الفطر", "فطره"],
+        "en": ["ramadan", "ramadhan", "fasting", "iftar", "suhoor", "sehri", "taraweeh", "laylat al-qadr", "eid", "eid al-fitr", "eid al-adha", "adha", "fitr", "takbir", "zakat al-fitr"]
+      }
+    },
+    {
+      "id": "mosques",
+      "names": { "ar": "المساجد ودور العبادة", "en": "Mosques & Worship" },
+      "keywords": {
+        "ar": ["مسجد", "مساجد", "مصلى", "مصليات", "كنيسه", "كنائس", "كاتدرائيه", "معبد", "معابد", "كنيس", "حسينيه", "مزار", "ضريح", "مناره", "ماذنه", "قبه", "محراب"],
+        "en": ["mosque", "mosques", "masjid", "church", "churches", "cathedral", "temple", "temples", "synagogue", "synagogues", "shrine", "shrines", "minaret", "mihrab", "worship"]
+      }
+    },
+    {
+      "id": "figures",
+      "names": { "ar": "الشيوخ والعلماء", "en": "Scholars & Clergy" },
+      "keywords": {
+        "ar": ["مشايخ", "مفتي", "ازهر", "ازهري", "شيخ الازهر", "بابا", "فاتيكان", "بطريرك", "بطريركيه", "اسقف", "اساقفه", "قسيس", "قساوسه", "راهب", "رهبان", "حاخام", "حاخامات", "هيئه كبار العلماء", "دار الافتاء"],
+        "en": ["pope", "papal", "vatican", "patriarch", "bishop", "archbishop", "cardinal", "priest", "clergy", "cleric", "imam", "sheikh", "shaykh", "mufti", "rabbi", "ayatollah", "ulama", "grand imam"]
+      }
+    },
+    {
+      "id": "interfaith",
+      "names": { "ar": "حوار الأديان", "en": "Interfaith" },
+      "keywords": {
+        "ar": ["اديان", "ديانه", "ديني", "دينيه", "حوار الاديان", "حرية الدين", "حرية المعتقد", "ازدراء", "تجديف", "اضطهاد ديني", "طائفه", "طوائف", "طائفي", "طائفيه", "مذهب", "مذاهب", "شيعي", "شيعيه", "شيعه", "صوفي", "صوفيه", "اقليات دينيه"],
+        "en": ["interfaith", "religion", "religions", "religious", "faith", "faiths", "religious freedom", "blasphemy", "blasphemous", "persecution", "sect", "sectarian", "sunni", "shia", "shiite", "sufi", "sufism", "ahmadi", "alawite", "druze", "minority", "minorities", "dialogue", "coexistence"]
+      }
+    },
+    {
+      "id": "community",
+      "names": { "ar": "المسلمون حول العالم", "en": "Muslim Communities" },
+      "keywords": {
+        "ar": ["جاليه", "جالية مسلمه", "مسلمو", "مسلمون", "مسلمين", "اقليات مسلمه", "مجتمع مسلم", "مركز اسلامي", "جمعيه اسلاميه", "حجاب", "محجبه", "محجبات", "اسلاموفوبيا", "معاداه الاسلام", "مسجد"],
+        "en": ["muslim community", "muslims", "islamophobia", "hijab", "niqab", "burqa", "diaspora", "muslim council", "islamic center", "islamic centre"]
+      }
+    }
+  ],
+  "defaultCategory": {
+    "id": "faith",
+    "names": { "ar": "أخبار دينية", "en": "Faith News" }
+  },
+  "minCategoryItems": 2
+}
